@@ -1,0 +1,31 @@
+.container{
+  text-align: center;
+  margin-top:20px;
+}
+.input{
+  width:400px;
+  height:30px;
+}
+.btn{
+  margin-left: 5px;
+  height:35px;
+ background-color: rgb(80, 185, 120);
+ border-width: 0cap;
+}
+
+.box{
+  margin-top: 30px;
+  gap:30px;
+  display:flex;
+   margin-left:300px;
+}
+h1{
+  color:blue
+}
+body{
+  background-color: rgb(197, 137, 160);
+}
+.delBtn{
+  background-color: red;
+  border-width: 0cap;
+}

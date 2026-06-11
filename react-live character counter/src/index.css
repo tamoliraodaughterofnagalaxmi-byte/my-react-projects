@@ -1,0 +1,38 @@
+.container{
+  display:flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  background-color:rgb(227, 176, 185);
+  margin:auto;
+  padding:10px;
+  width:550px;
+  height:400px;
+ }
+ .subheading{
+  margin-top: 0px;
+  margin-left: 0px;
+ }
+ .typing {
+   height:100px;
+   width:350px;
+   padding:10px;
+   vertical-align: top;
+   resize: none;
+   border-radius: 10px;
+ }
+ .display{
+  background-color:rgb(172, 130, 212);
+  margin-top: 20px;
+  border-radius: 5px;
+  width: 200px;
+  padding-left:10px;
+}
+body{
+  background-color: antiquewhite;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin:0;
+}

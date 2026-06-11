@@ -1,0 +1,22 @@
+.container{
+  display:flex;
+  justify-content: space-between;
+}
+.box{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  height:100vh;
+  flex-direction: column;
+  background: white;
+  border-radius: 12px;
+  padding:40px 48px;
+  border:none;
+  text-align: center;
+  }
+  .outerbox{
+    display:flex;
+     justify-content: center;
+     align-items:center;
+    min-height:80vh;
+  }
